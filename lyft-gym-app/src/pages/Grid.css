@@ -1,0 +1,77 @@
+.page-container {
+  min-height: calc(100vh - 84px);
+  padding: 80px 40px;
+  /* Applies your background image with the 75% dark blend overlay seamlessly */
+  background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), 
+              url('../bg.png') no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-grid {
+  display: flex;
+  flex-direction: row; /* Aligns product blocks horizontally side-by-side */
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  width: 100%;
+  max-width: 1200px;
+  flex-wrap: wrap; /* Wraps clean if the user resizes their screen */
+  margin-top: 20px;
+}
+
+.product-card {
+  background-color: #628141; /* Your exact accent green color specifications */
+  color: #000000; /* Crisp black text matching your design blocks */
+  flex: 1;
+  min-width: 280px;
+  max-width: 340px;
+  padding: 45px 35px;
+  border-radius: 20px; /* Rounded card borders matching the layout wireframes */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 300px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px); /* Premium subtle hover liftoff */
+}
+
+.product-card h3 {
+  font-size: 26px;
+  font-weight: 800; /* Emphasizes the TT Autonomous heavy tech font feel */
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.product-card p {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.buy-button {
+  width: 100%;
+  background-color: #000000; /* Pure black purchase execution buttons */
+  color: #ffffff;
+  border: none;
+  padding: 16px;
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  border-radius: 8px;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease;
+}
+
+.buy-button:hover {
+  background-color: #222222;
+}

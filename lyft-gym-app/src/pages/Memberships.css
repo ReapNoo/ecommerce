@@ -1,0 +1,87 @@
+.memberships-container {
+  min-height: calc(100vh - 84px);
+  padding: 80px 40px;
+  /* Using a subtle dark gradient over the image to keep text perfectly legible */
+  background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), 
+              url('../bg.png') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.membership-row {
+  display: flex;
+  flex-direction: row; /* Enforces horizontal layout layout side-by-side */
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  width: 100%;
+  max-width: 1200px;
+  flex-wrap: wrap; /* Keeps it responsive if the window gets small */
+}
+
+.membership-card {
+  background-color: #628141; /* Your exact requested element background color */
+  color: #000000; /* Black text matching your original block design */
+  flex: 1;
+  min-width: 300px;
+  max-width: 360px;
+  padding: 45px 35px;
+  border-radius: 20px; /* Matching the curved green blocks from your design */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.membership-card h2 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.input-group {
+  margin-bottom: 25px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.input-group input {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.15); /* Sleek overlay input contrast */
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  padding: 14px;
+  color: #000000;
+  font-weight: 700;
+  font-size: 16px;
+  border-radius: 8px;
+  outline: none;
+}
+
+.action-button {
+  width: 100%;
+  background-color: #000000; /* Crisp contrast action buttons */
+  color: #ffffff;
+  border: none;
+  padding: 16px;
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  border-radius: 8px;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease;
+}
+
+.action-button:hover {
+  background-color: #222222;
+}

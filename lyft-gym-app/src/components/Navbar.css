@@ -1,0 +1,39 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 50px;
+  background-color: #1B211A; /* Your exact header background color */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.brand-logo {
+  font-size: 32px;
+  font-weight: 800;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+
+.navbar-links {
+  display: flex;       /* Forces the vertical list to go horizontal */
+  list-style: none;    /* Strips out the default purple bullet points */
+  margin: 0;
+  padding: 0;
+  gap: 40px;           /* Spaces your links out cleanly */
+}
+
+.navbar-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.navbar-links a:hover {
+  color: #628141;      /* Highlights with your brand green on hover */
+}
